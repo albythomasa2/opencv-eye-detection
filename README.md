@@ -61,18 +61,18 @@ Eye-Detection/
 │   └── haarcascade_eye.xml
 ├── eyes_open.jpg
 ├── eyes_closed.jpg
-├── something.py
+├── eye_detection.py
 └── README.md
 ```
 
 ## ▶️ Usage
 
-Update the image and Haar Cascade paths in `something.py` to match your project directory.
+Update the image and Haar Cascade paths in `eye_detection.py` to match your project directory.
 
 Run the program:
 
 ```bash
-python something.py
+python eye_detection.py
 ```
 
 Two windows will appear displaying the processed images, with rectangles indicating detected faces and eyes.
@@ -96,13 +96,6 @@ Press any key to close the windows.
 - Haar Cascade detection is sensitive to lighting, image quality, and face orientation.
 - The program currently processes static images rather than a live camera feed.
 - Detection does not guarantee accurate identification of eye state.
-
-## 🚀 Future Improvements
-
-- Add real-time eye detection using a webcam.
-- Improve eye-state classification accuracy.
-- Add support for multiple faces.
-- Experiment with more advanced computer vision techniques.
 
 ---
 
